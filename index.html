@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CONGO DIGITAL AI – Agence digitale pour commerçants et entreprises</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#F2F4F0;--surface:#fff;--ink:#0E2A20;--muted:#4B5F56;--green:#0B3D2E;--sun:#FFC20E;--line:#D3DAD5;--wa:#1FA855;--font:"Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0A1612;--surface:#12251D;--ink:#EAF1EC;--muted:#9FB3A8;--line:#274034;--green:#0F4A38}}
+:root[data-theme="dark"]{--bg:#0A1612;--surface:#12251D;--ink:#EAF1EC;--muted:#9FB3A8;--line:#274034;--green:#0F4A38}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 var(--font)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--green);z-index:30}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.12;margin:0}h2{font-size:1.9rem;font-weight:800;margin-bottom:10px}h3{font-size:1.2rem}
+p{margin:0 0 12px;max-width:62ch}a{color:inherit}.muted{color:var(--muted)}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+header.top{position:sticky;top:env(safe-area-inset-top,0px);background:var(--green);color:#F4F8F5;z-index:20}
+.bar{display:flex;align-items:center;justify-content:space-between;height:56px}
+.brand{font-weight:800;text-decoration:none}.brand b{color:var(--sun)}
+.menu-btn{background:none;border:2px solid #CFE0D6;color:#F4F8F5;border-radius:8px;padding:6px 12px;font:inherit;font-weight:600}
+nav{display:none;padding-bottom:12px}nav.open{display:grid}
+nav a{padding:11px 0;border-top:1px solid #2A5C4A;text-decoration:none;font-weight:600}
+nav a.on{color:var(--sun)}
+@media(min-width:760px){.menu-btn{display:none}nav,nav.open{display:flex;gap:18px;padding:0}nav a{border:0;padding:0;font-size:.95rem}.bar{flex-wrap:nowrap}}
+.view{display:none}.view.on{display:block}
+section{padding:52px 0}.alt{background:var(--surface)}
+.hero{background:var(--green);color:#F4F8F5;padding:56px 0 60px}
+.hero h1{font-size:clamp(2.3rem,9vw,3.8rem);font-weight:800;max-width:14ch}
+.hero p{font-size:1.1rem;margin-top:18px;color:#CFE0D6}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-block;border:0;border-radius:10px;padding:14px 20px;font:inherit;font-weight:600;text-decoration:none;cursor:pointer;text-align:center}
+.wa{background:var(--wa);color:#fff}.sun{background:var(--sun);color:#1A1500}.ghost{border:2px solid #CFE0D6;color:#F4F8F5}.dark{background:var(--green);color:#fff}
+.list{margin-top:18px;border-top:2px solid var(--ink)}
+.list a,.list div{display:block;padding:16px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.list p{color:var(--muted);margin:4px 0 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px}
+.grid{display:grid;gap:16px;margin-top:18px}
+@media(min-width:680px){.grid.three{grid-template-columns:repeat(3,1fr)}.grid.two{grid-template-columns:repeat(2,1fr)}}
+.best{border:2px solid var(--sun)}
+.price{font-size:2.2rem;font-weight:800;margin:8px 0}.price small{font-size:1rem;font-weight:400;color:var(--muted)}
+ul.ck{padding-left:20px;margin:10px 0 16px;color:var(--muted)}
+.card .btn{width:100%}
+.page-head{background:var(--green);color:#F4F8F5;padding:40px 0}.page-head h1{font-size:2.2rem;font-weight:800}.page-head p{color:#CFE0D6;margin-top:10px}
+form{margin-top:18px}label{display:block;font-weight:600;margin:14px 0 6px}
+input,select,textarea{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+textarea{min-height:100px;resize:vertical}.err{color:#C62828;min-height:1.2em;margin:10px 0 0}
+form .btn{width:100%;margin-top:14px}
+footer{background:var(--green);color:#CFE0D6;padding:28px 0;font-size:.95rem}
+.float{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));background:var(--wa);color:#fff;text-decoration:none;font-weight:600;border-radius:999px;padding:14px 20px;box-shadow:0 4px 14px rgba(0,0,0,.3);z-index:20}
+#setup{display:none;position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:40;align-items:center;justify-content:center;padding:20px}
+#setup.on{display:flex}#setup .card{max-width:420px;width:100%}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <div class="bar"><a class="brand" href="#accueil">CONGO <b>DIGITAL</b> AI</a><button class="menu-btn" id="mb" aria-expanded="false">Menu</button></div>
+  <nav id="nav"><a href="#accueil">Accueil</a><a href="#agence">Agence</a><a href="#services">Services</a><a href="#tarifs">Tarifs</a><a href="#commande">Commander</a></nav>
+</div></header>
+
+<main>
+<div class="view" id="v-accueil">
+  <div class="hero"><div class="wrap">
+    <h1>Votre commerce mérite d’être vu.</h1>
+    <p>Affiches, vidéos, TikTok et réseaux sociaux pour les commerçants et les entreprises du Congo.</p>
+    <div class="btns"><a class="btn wa" data-wa href="#">Écrire sur WhatsApp</a><a class="btn ghost" href="#commande">Passer commande</a></div>
+  </div></div>
+  <section><div class="wrap"><h2>Nos services</h2><p class="muted">Touchez un service pour voir ce qu’il comprend.</p><div class="list" id="home-svc"></div></div></section>
+  <section class="alt"><div class="wrap"><h2>Pourquoi choisir CONGO DIGITAL AI</h2>
+    <div class="grid two">
+      <div class="card"><h3>Des prix accessibles</h3><p class="muted">Des forfaits pensés pour les petits commerces, à partir de 5 $.</p></div>
+      <div class="card"><h3>Livraison rapide</h3><p class="muted">Vos affiches arrivent en 24 h, directement sur WhatsApp.</p></div>
+      <div class="card"><h3>Contenus qui vous ressemblent</h3><p class="muted">Des visuels adaptés à votre quartier, vos produits et vos clients.</p></div>
+      <div class="card"><h3>Un seul contact</h3><p class="muted">Vous nous écrivez sur WhatsApp, nous nous occupons du reste, corrections incluses.</p></div>
+    </div></div></section>
+  <section><div class="wrap"><h2>Ce que disent nos clients</h2><div id="testi" class="grid"></div></div></section>
+  <section class="alt"><div class="wrap"><h2>Prêt à commencer ?</h2><p class="muted">Décrivez votre besoin, nous vous répondons rapidement.</p><div class="btns"><a class="btn dark" href="#commande">Passer commande</a></div></div></section>
+</div>
+
+<div class="view" id="v-agence">
+  <div class="page-head"><div class="wrap"><h1>Notre agence</h1><p>Une agence digitale congolaise pour les commerces d’ici.</p></div></div>
+  <section><div class="wrap">
+    <p>CONGO DIGITAL AI aide les commerçants et les entreprises à se faire connaître en ligne. Nous créons des affiches, des vidéos promotionnelles et des contenus TikTok, et nous gérons vos réseaux sociaux.</p>
+    <p>Nous utilisons l’intelligence artificielle et des outils modernes pour produire vite et à petit prix, sans sacrifier la qualité. Chaque création est adaptée à votre activité et à vos clients.</p>
+    <div class="grid two"><div class="card"><h3>Notre mission</h3><p class="muted">Donner à chaque commerce, petit ou grand, une présence en ligne professionnelle.</p></div><div class="card"><h3>Notre méthode</h3><p class="muted">Vous nous décrivez votre besoin, nous proposons, vous validez, nous livrons.</p></div></div>
+    <div class="btns"><a class="btn dark" href="#services">Voir nos services</a></div>
+  </div></section>
+</div>
+
+<div class="view" id="v-services">
+  <div class="page-head"><div class="wrap"><h1>Nos services</h1><p>Quatre services pour développer votre commerce.</p></div></div>
+  <section><div class="wrap"><div class="list" id="all-svc"></div></div></section>
+</div>
+
+<div class="view" id="v-service">
+  <div class="page-head"><div class="wrap"><h1 id="s-title"></h1><p id="s-intro"></p></div></div>
+  <section><div class="wrap">
+    <h2>Ce qui est inclus</h2><ul class="ck" id="s-inc"></ul>
+    <h2>Pour qui ?</h2><p class="muted" id="s-for"></p>
+    <div class="card best"><h3 id="s-price"></h3><p class="muted" id="s-delay"></p><a class="btn dark" id="s-order" href="#commande">Commander ce service</a></div>
+    <p style="margin-top:18px"><a href="#services">← Tous les services</a></p>
+  </div></section>
+</div>
+
+<div class="view" id="v-tarifs">
+  <div class="page-head"><div class="wrap"><h1>Tarifs</h1><p>Trois forfaits simples. Paiement en dollars ou par mobile money.</p></div></div>
+  <section><div class="wrap"><div class="grid three">
+    <div class="card"><h3>Affiche</h3><div class="price">5 $ <small>/ affiche</small></div><ul class="ck"><li>1 affiche personnalisée</li><li>1 correction incluse</li><li>Livraison en 24 h</li></ul><a class="btn dark" href="#commande" data-pick="Affiche publicitaire">Commander</a></div>
+    <div class="card best"><h3>Vidéo + TikTok</h3><div class="price">25 $ <small>/ pack</small></div><ul class="ck"><li>3 vidéos promotionnelles</li><li>Formats TikTok et WhatsApp</li><li>Musique et sous-titres</li></ul><a class="btn dark" href="#commande" data-pick="Vidéo promotionnelle">Commander</a></div>
+    <div class="card"><h3>Réseaux sociaux</h3><div class="price">50 $ <small>/ mois</small></div><ul class="ck"><li>12 publications par mois</li><li>Réponses aux messages</li><li>Bilan mensuel</li></ul><a class="btn dark" href="#commande" data-pick="Gestion des réseaux sociaux">Commander</a></div>
+  </div><p class="muted" style="margin-top:16px">Besoin d’un devis sur mesure ? <a href="#" data-wa>Écrivez-nous sur WhatsApp</a>.</p></div></section>
+</div>
+
+<div class="view" id="v-commande">
+  <div class="page-head"><div class="wrap"><h1>Passer commande</h1><p>Remplissez le formulaire : votre commande s’ouvre dans WhatsApp, il ne reste qu’à l’envoyer.</p></div></div>
+  <section><div class="wrap"><form id="order" class="card" novalidate>
+    <label for="nom">Votre nom</label><input id="nom" autocomplete="name">
+    <label for="biz">Nom de votre commerce ou entreprise</label><input id="biz">
+    <label for="svc">Service souhaité</label>
+    <select id="svc"><option>Affiche publicitaire</option><option>Vidéo promotionnelle</option><option>Contenus TikTok</option><option>Gestion des réseaux sociaux</option><option>Autre demande</option></select>
+    <label for="msg">Décrivez votre besoin</label><textarea id="msg" placeholder="Ex. : affiche pour la promotion de fin d’année, couleurs vert et jaune"></textarea>
+    <p class="err" id="err" role="alert"></p>
+    <button class="btn wa" type="submit">Envoyer ma commande sur WhatsApp</button>
+  </form></div></section>
+</div>
+</main>
+
+<footer><div class="wrap">CONGO DIGITAL AI · Affiches, vidéos, TikTok et réseaux sociaux<br><a href="#" data-wa>Contact WhatsApp</a></div></footer>
+<a class="float" data-wa href="#">WhatsApp</a>
+
+<div id="setup" role="dialog" aria-modal="true"><div class="card">
+  <h3>Configurer WhatsApp</h3>
+  <p class="muted">Entrez votre numéro avec l’indicatif, sans « + » (ex. 243812345678). Il est enregistré seulement sur ce téléphone, pour tester.</p>
+  <input id="num" inputmode="numeric" placeholder="Votre numéro WhatsApp">
+  <p class="err" id="nerr" role="alert"></p>
+  <button class="btn wa" id="nsave" style="width:100%;margin-top:8px">Enregistrer et tester</button>
+  <button class="btn" id="nclose" style="width:100%;margin-top:8px">Fermer</button>
+</div></div>
+
+<script>
+// Numéro WhatsApp de l’agence : indicatif + numéro, sans « + » ni espaces. Laissez vide tant qu’il n’est pas confirmé.
+var WHATSAPP = "243836260174";
+// Avis clients réels uniquement : { nom: "…", commerce: "…", texte: "…" }
+var TESTIMONIALS = [];
+var SERVICES = {
+  affiches:{t:"Affiches publicitaires",d:"Une affiche claire, prête à partager sur WhatsApp, Facebook et Instagram.",inc:["Conception personnalisée à vos couleurs","Votre logo, vos prix et vos contacts","Formats pour statut WhatsApp et réseaux","1 correction incluse"],f:"Boutiques, restaurants, salons, églises, événements : tout commerce qui veut annoncer une promotion ou une ouverture.",p:"À partir de 5 $",l:"Livraison en 24 h",o:"Affiche publicitaire"},
+  videos:{t:"Vidéos promotionnelles",d:"Des vidéos courtes qui présentent vos produits et donnent envie de venir ou d’appeler.",inc:["Montage vertical 9:16","Musique, textes et sous-titres","Format adapté à WhatsApp, TikTok et Facebook","Appel à l’action avec vos contacts"],f:"Commerces qui veulent montrer leurs produits, leur boutique ou une offre du moment.",p:"Pack de 3 vidéos : 25 $",l:"Livraison selon la complexité, confirmée à la commande",o:"Vidéo promotionnelle"},
+  tiktok:{t:"Contenus TikTok",d:"Des idées et des vidéos pensées pour TikTok afin d’atteindre plus de clients.",inc:["Idées de vidéos adaptées à votre activité","Scripts courts et accrocheurs","Montage au format TikTok","Conseils de publication"],f:"Entrepreneurs et commerces qui veulent se faire connaître auprès d’un public plus large.",p:"Inclus dans le pack Vidéo + TikTok : 25 $",l:"Livraison confirmée à la commande",o:"Contenus TikTok"},
+  reseaux:{t:"Gestion des réseaux sociaux",d:"Nous planifions et publions pour vous chaque semaine, et répondons à vos messages.",inc:["12 publications par mois","Calendrier de publication","Réponses aux messages","Bilan mensuel"],f:"Commerces et entreprises qui n’ont pas le temps d’animer leurs pages.",p:"50 $ par mois",l:"Démarrage dès la validation de votre commande",o:"Gestion des réseaux sociaux"}
+};
+var $=function(id){return document.getElementById(id)};
+var NUM=WHATSAPP;
+try{ if(!NUM) NUM=localStorage.getItem("cdai_num")||""; }catch(e){}
+function waLink(text){return "https://wa.me/"+NUM+(text?"?text="+encodeURIComponent(text):"")}
+function openWA(text){ if(!NUM){ $("setup").dataset.text=text||""; $("setup").classList.add("on"); $("num").focus(); return; } window.open(waLink(text),"_blank","noopener"); }
+document.addEventListener("click",function(e){
+  var a=e.target.closest("[data-wa]"); if(a){ e.preventDefault(); openWA("Bonjour CONGO DIGITAL AI, je souhaite des informations."); }
+  var p=e.target.closest("[data-pick]"); if(p){ $("svc").value=p.getAttribute("data-pick"); }
+});
+$("nclose").onclick=function(){$("setup").classList.remove("on")};
+$("nsave").onclick=function(){
+  var v=$("num").value.replace(/\D/g,"");
+  if(v.length<8||v.length>15){ $("nerr").textContent="Entrez un numéro valide avec l’indicatif du pays, par exemple 243812345678."; return; }
+  NUM=v; try{localStorage.setItem("cdai_num",v);}catch(e){}
+  $("nerr").textContent=""; $("setup").classList.remove("on");
+  openWA($("setup").dataset.text||"Bonjour CONGO DIGITAL AI, je souhaite des informations.");
+};
+var html=Object.keys(SERVICES).map(function(k){var s=SERVICES[k];return '<a href="#'+k+'"><h3>'+s.t+'</h3><p>'+s.d+'</p></a>'}).join("");
+$("home-svc").innerHTML=html; $("all-svc").innerHTML=html;
+$("testi").innerHTML=TESTIMONIALS.length?TESTIMONIALS.map(function(t){var d=document.createElement("div");d.className="card";var q=document.createElement("p");q.textContent="“"+t.texte+"”";var n=document.createElement("p");n.className="muted";n.textContent=t.nom+", "+t.commerce;d.appendChild(q);d.appendChild(n);return d.outerHTML}).join(""):'<div class="card"><h3>Soyez parmi nos premiers clients</h3><p class="muted">Nos premiers avis arrivent bientôt. Commandez votre première affiche et dites-nous ce que vous en pensez.</p><a class="btn dark" href="#commande">Commander</a></div>';
+$("order").addEventListener("submit",function(e){
+  e.preventDefault();
+  var nom=$("nom").value.trim(),biz=$("biz").value.trim();
+  if(!nom||!biz){$("err").textContent="Indiquez votre nom et le nom de votre commerce pour envoyer la commande.";return;}
+  $("err").textContent="";
+  openWA("Bonjour CONGO DIGITAL AI,\nNouvelle commande :\n• Nom : "+nom+"\n• Commerce : "+biz+"\n• Service : "+$("svc").value+"\n• Besoin : "+($("msg").value.trim()||"à préciser"));
+});
+$("mb").onclick=function(){var o=$("nav").classList.toggle("open");$("mb").setAttribute("aria-expanded",o)};
+function route(){
+  var h=(location.hash||"#accueil").slice(1),id="v-"+h;
+  if(SERVICES[h]){var s=SERVICES[h];$("s-title").textContent=s.t;$("s-intro").textContent=s.d;$("s-inc").innerHTML=s.inc.map(function(x){return "<li>"+x+"</li>"}).join("");$("s-for").textContent=s.f;$("s-price").textContent=s.p;$("s-delay").textContent=s.l;$("s-order").setAttribute("data-pick",s.o);id="v-service";}
+  if(!$(id)){id="v-accueil";h="accueil";}
+  document.querySelectorAll(".view").forEach(function(v){v.classList.toggle("on",v.id===id)});
+  document.querySelectorAll("nav a").forEach(function(a){a.classList.toggle("on",a.getAttribute("href")==="#"+(SERVICES[h]?"services":h))});
+  $("nav").classList.remove("open");$("mb").setAttribute("aria-expanded","false");window.scrollTo(0,0);
+}
+window.addEventListener("hashchange",route);route();
+</script>
+</body>
+</html>
